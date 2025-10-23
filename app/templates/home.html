@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+</head>
+<body>
+    {% block header %}
+    <div class="container">
+        <div class="air"></div>
+        <div class="block_account">
+            <div class="sign_in">
+                <p>Sign in</p>
+            </div>
+            <div class="sign_up">
+                <p>Sign up</p>
+            </div>
+        </div>
+    </div>
+    {% endblock header %}
+</body>
+</html>
